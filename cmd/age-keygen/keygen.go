@@ -13,7 +13,7 @@ import (
 	"runtime/debug"
 	"time"
 
-	"github.com/luxfi/age"
+	"lux.network/age"
 	"golang.org/x/term"
 )
 

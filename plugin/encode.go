@@ -11,7 +11,7 @@ import (
 	"strings"
 
 	"filippo.io/hpke"
-	"github.com/luxfi/age/internal/bech32"
+	"lux.network/age/internal/bech32"
 )
 
 // EncodeIdentity encodes a plugin identity string for a plugin with the given

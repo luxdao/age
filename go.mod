@@ -1,4 +1,4 @@
-module github.com/luxfi/age
+module lux.network/age
 
 go 1.27.1
 

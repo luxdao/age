@@ -13,7 +13,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/luxfi/age/internal/format"
+	"lux.network/age/internal/format"
 )
 
 func TestStanzaMarshal(t *testing.T) {

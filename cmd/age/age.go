@@ -20,11 +20,11 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/luxfi/age"
-	"github.com/luxfi/age/agessh"
-	"github.com/luxfi/age/armor"
-	"github.com/luxfi/age/internal/term"
-	"github.com/luxfi/age/plugin"
+	"lux.network/age"
+	"lux.network/age/agessh"
+	"lux.network/age/armor"
+	"lux.network/age/internal/term"
+	"lux.network/age/plugin"
 )
 
 const usage = `Usage:

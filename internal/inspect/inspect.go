@@ -7,9 +7,9 @@ import (
 	"io"
 	"strings"
 
-	"github.com/luxfi/age/armor"
-	"github.com/luxfi/age/internal/format"
-	"github.com/luxfi/age/internal/stream"
+	"lux.network/age/armor"
+	"lux.network/age/internal/format"
+	"lux.network/age/internal/stream"
 )
 
 type Metadata struct {

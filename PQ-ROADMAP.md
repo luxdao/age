@@ -2,7 +2,7 @@
 
 ## Two KEMs, Both First-Class
 
-luxfi/age supports two hybrid post-quantum KEMs. Callers choose at runtime.
+lux.network/age supports two hybrid post-quantum KEMs. Callers choose at runtime.
 
 ### 1. HPKE ML-KEM-768 + X25519 (shipped v1.3.0+)
 
@@ -48,7 +48,7 @@ age-keygen --pq=xwing    # force X-Wing
 ### C. Programmatic API
 
 ```go
-import "github.com/luxfi/age"
+import "lux.network/age"
 
 type PQKemType string
 const (

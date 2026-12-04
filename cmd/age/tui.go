@@ -23,8 +23,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/luxfi/age/armor"
-	"github.com/luxfi/age/internal/term"
+	"lux.network/age/armor"
+	"lux.network/age/internal/term"
 )
 
 // l is a logger with no prefixes.

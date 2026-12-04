@@ -11,8 +11,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/luxfi/age"
-	"github.com/luxfi/age/plugin"
+	"lux.network/age"
+	"lux.network/age/plugin"
 )
 
 const usage = `age-plugin-batchpass is an age plugin that enables non-interactive

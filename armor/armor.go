@@ -17,7 +17,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/luxfi/age/internal/format"
+	"lux.network/age/internal/format"
 )
 
 const (

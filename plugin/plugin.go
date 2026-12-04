@@ -17,8 +17,8 @@ import (
 	"slices"
 	"strconv"
 
-	"github.com/luxfi/age"
-	"github.com/luxfi/age/internal/format"
+	"lux.network/age"
+	"lux.network/age/internal/format"
 )
 
 // TODO: add plugin test framework.

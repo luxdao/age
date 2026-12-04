@@ -17,8 +17,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/age"
-	"github.com/luxfi/age/internal/bech32"
+	"lux.network/age"
+	"lux.network/age/internal/bech32"
 )
 
 func TestMain(m *testing.M) {

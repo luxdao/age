@@ -4,7 +4,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/age/internal/term"
+	"lux.network/age/internal/term"
 )
 
 // NewTerminalUI returns a [ClientUI] that uses the terminal to request inputs,

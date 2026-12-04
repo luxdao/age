@@ -17,11 +17,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/age"
-	"github.com/luxfi/age/armor"
-	"github.com/luxfi/age/internal/format"
-	"github.com/luxfi/age/internal/inspect"
-	"github.com/luxfi/age/internal/stream"
+	"lux.network/age"
+	"lux.network/age/armor"
+	"lux.network/age/internal/format"
+	"lux.network/age/internal/inspect"
+	"lux.network/age/internal/stream"
 	"golang.org/x/crypto/chacha20poly1305"
 	"golang.org/x/crypto/hkdf"
 

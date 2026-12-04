@@ -8,9 +8,9 @@ import (
 	"os"
 	"runtime/debug"
 
-	"github.com/luxfi/age"
-	"github.com/luxfi/age/internal/bech32"
-	"github.com/luxfi/age/plugin"
+	"lux.network/age"
+	"lux.network/age/internal/bech32"
+	"lux.network/age/plugin"
 )
 
 const usage = `Usage:

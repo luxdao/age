@@ -12,7 +12,7 @@ import (
 	"os"
 	"runtime/debug"
 
-	"github.com/luxfi/age/internal/inspect"
+	"lux.network/age/internal/inspect"
 )
 
 const usage = `Usage:

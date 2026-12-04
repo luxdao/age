@@ -17,7 +17,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/age"
+	"lux.network/age"
 )
 
 func ExampleEncrypt() {

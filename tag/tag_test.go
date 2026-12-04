@@ -9,9 +9,9 @@ import (
 	"io"
 	"testing"
 
-	"github.com/luxfi/age"
-	"github.com/luxfi/age/tag"
-	"github.com/luxfi/age/tag/internal/tagtest"
+	"lux.network/age"
+	"lux.network/age/tag"
+	"lux.network/age/tag/internal/tagtest"
 )
 
 func TestClassicRoundTrip(t *testing.T) {

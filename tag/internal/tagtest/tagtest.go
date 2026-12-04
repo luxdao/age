@@ -11,9 +11,9 @@ import (
 
 	"filippo.io/hpke"
 	"filippo.io/nistec"
-	"github.com/luxfi/age"
-	"github.com/luxfi/age/internal/format"
-	"github.com/luxfi/age/tag"
+	"lux.network/age"
+	"lux.network/age/internal/format"
+	"lux.network/age/tag"
 )
 
 type ClassicIdentity struct {

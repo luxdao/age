@@ -12,7 +12,7 @@ import (
 	"testing"
 	"testing/iotest"
 
-	"github.com/luxfi/age/internal/stream"
+	"lux.network/age/internal/stream"
 	"golang.org/x/crypto/chacha20poly1305"
 )
 
