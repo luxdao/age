@@ -21,8 +21,8 @@ import (
 
 	exec "golang.org/x/sys/execabs"
 
-	"github.com/luxfi/age"
-	"github.com/luxfi/age/internal/format"
+	"lux.network/age"
+	"lux.network/age/internal/format"
 )
 
 type Recipient struct {

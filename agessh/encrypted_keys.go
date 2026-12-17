@@ -10,7 +10,7 @@ import (
 	"crypto/rsa"
 	"fmt"
 
-	"github.com/luxfi/age"
+	"lux.network/age"
 	"golang.org/x/crypto/ssh"
 )
 

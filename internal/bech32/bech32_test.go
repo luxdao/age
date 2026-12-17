@@ -20,7 +20,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/age/internal/bech32"
+	"lux.network/age/internal/bech32"
 )
 
 func TestBech32(t *testing.T) {

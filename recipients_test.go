@@ -10,7 +10,7 @@ import (
 	"io"
 	"testing"
 
-	"github.com/luxfi/age"
+	"lux.network/age"
 )
 
 func TestX25519RoundTrip(t *testing.T) {

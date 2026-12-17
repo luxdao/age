@@ -12,7 +12,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/luxfi/age/agessh"
+	"lux.network/age/agessh"
 	"golang.org/x/crypto/ssh"
 )
 

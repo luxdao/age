@@ -9,7 +9,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/age"
+	"lux.network/age"
 )
 
 // LazyScryptIdentity is an age.Identity that requests a passphrase only if it

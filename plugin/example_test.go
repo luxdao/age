@@ -4,8 +4,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/luxfi/age"
-	"github.com/luxfi/age/plugin"
+	"lux.network/age"
+	"lux.network/age/plugin"
 )
 
 type Recipient struct{}

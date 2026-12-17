@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/age/internal/format"
-	"github.com/luxfi/age/internal/stream"
+	"lux.network/age/internal/format"
+	"lux.network/age/internal/stream"
 )
 
 // buildFile serializes a header with a single stanza of the given type,
